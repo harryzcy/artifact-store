@@ -509,8 +509,7 @@ fn deserialize_key(key: &[u8]) -> Vec<Vec<u8>> {
         } else if *byte == b'\\' {
             escape = true;
         } else if *byte == b'#' {
-            result.push(part);
-            part = Vec::new();
+            result.push(std::mem::take(&mut part));
         } else {
             part.push(*byte);
         }
