@@ -16,7 +16,7 @@ permissions:
 jobs:
   super-linter:
     name: Super Linter
-    uses: harryzcy/github-actions/.github/workflows/linter.yml@aa7f60a1647db8f977996695e58c0140fef66e53 # main
+    uses: harryzcy/github-actions/.github/workflows/linter.yml@ab601632eacdf705c5c0f8f7072eecaf47407bd5 # main
 
   rust-fmt:
     name: Rust Format
@@ -71,4 +71,4 @@ jobs:
 
   spelling:
     name: Spelling
-    uses: harryzcy/github-actions/.github/workflows/spelling.yml@aa7f60a1647db8f977996695e58c0140fef66e53 # main
+    uses: harryzcy/github-actions/.github/workflows/spelling.yml@ab601632eacdf705c5c0f8f7072eecaf47407bd5 # main
